@@ -1,0 +1,24 @@
+{
+  "name": "bhashabuddy-voicebridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual technical English learning platform for regional-medium engineering students",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "test": "npm run test --workspace server",
+    "verify": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=22.13.0",
+    "npm": ">=10"
+  }
+}

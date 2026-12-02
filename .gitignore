@@ -1,0 +1,6 @@
+node_modules/
+client/dist/
+server/data/progress.json
+.DS_Store
+.env
+server/data/peer.json
